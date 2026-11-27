@@ -1,8 +1,29 @@
-# Breach Autopsy 
+# 🛡️ Breach Autopsy
 
 A practical cybersecurity research project examining three major real-world security incidents: **Equifax (2017), Target (2013), and Colonial Pipeline (2021)**. This project evaluates the attack methods, security weaknesses, business impact, risk severity, attack lifecycle, potential SOC detection opportunities, and defensive security controls associated with each incident.
 
 The objective is to understand how security failures occur, how attackers exploit weaknesses, and how organizations can strengthen their security posture through effective monitoring, risk management, and defence-in-depth strategies.
+
+---
+
+## 🌐 Project Website
+
+Explore the interactive Breach Autopsy website, designed to present cybersecurity research through an animated and interactive interface.
+
+**[🚀 Visit Breach Autopsy Website](https://akhileshmanda21.github.io/Breach-Autopsy/)**
+
+### Website Features
+
+- Interactive cybersecurity-themed interface.
+- Animated terminal-style introduction.
+- Real-world breach case study cards.
+- Interactive eight-stage attack lifecycle.
+- CIA Triad and risk assessment explanations.
+- SOC detection opportunity visualizations.
+- Home lab security and defence-in-depth overview.
+- Responsive design for desktop and mobile devices.
+
+**Technologies Used:** HTML, CSS, JavaScript, GitHub Pages.
 
 ---
 
@@ -23,6 +44,7 @@ The project also connects real-world incident analysis with a personal cybersecu
 The Equifax breach involved attackers exploiting an unpatched vulnerability in the Apache Struts web application framework to gain unauthorized access to internal systems and steal sensitive personal information.
 
 **Areas investigated:**
+
 - Exploitation of Apache Struts vulnerability (CVE-2017-5638).
 - Vulnerability and patch management failures.
 - Exposure of sensitive personal information.
@@ -36,6 +58,7 @@ The Equifax breach involved attackers exploiting an unpatched vulnerability in t
 The Target breach involved attackers using compromised third-party vendor credentials to gain access to the organization's network and reach point-of-sale systems. Malware was deployed to collect payment card information.
 
 **Areas investigated:**
+
 - Third-party vendor access compromise.
 - Network segmentation weaknesses.
 - POS malware and payment card data theft.
@@ -49,6 +72,7 @@ The Target breach involved attackers using compromised third-party vendor creden
 The Colonial Pipeline incident involved the DarkSide ransomware group gaining access through a compromised legacy VPN account that did not have multi-factor authentication enabled. The incident resulted in data theft, ransomware deployment, and disruption to pipeline operations.
 
 **Areas investigated:**
+
 - Compromised VPN credentials.
 - Legacy account security weaknesses.
 - Lack of multi-factor authentication.
@@ -80,8 +104,8 @@ The primary objectives of this project are to:
 
 Each incident is evaluated using the three fundamental principles of information security.
 
-| Security Principle | Assessment Focus |
-|---|---|
+| **Security Principle** | **Assessment Focus** |
+| ---------------------- | -------------------- |
 | Confidentiality | Unauthorized disclosure or exposure of sensitive information |
 | Integrity | Unauthorized modification or manipulation of systems and data |
 | Availability | Disruption or loss of access to systems and services |
@@ -96,8 +120,8 @@ Each breach is examined to identify the security weaknesses that contributed to 
 
 Both likelihood and impact are rated on a scale of 1 to 5.
 
-| Risk Score | Risk Classification |
-|---:|---|
+| **Risk Score** | **Risk Classification** |
+| -------------- | ----------------------- |
 | 1–4 | Low |
 | 5–9 | Moderate |
 | 10–16 | High |
@@ -109,8 +133,8 @@ Both likelihood and impact are rated on a scale of 1 to 5.
 
 The incidents are mapped against eight attack lifecycle stages to understand attacker behaviour and identify possible detection opportunities.
 
-| No. | Attack Lifecycle Stage |
-|---:|---|
+| **No.** | **Attack Lifecycle Stage** |
+| ------- | -------------------------- |
 | 1 | Reconnaissance |
 | 2 | Initial Access |
 | 3 | Execution |
@@ -126,8 +150,8 @@ Where public reporting does not establish a specific technique, it is documented
 
 Potential log sources are identified for each incident to understand how a Security Operations Center could monitor and investigate similar activity.
 
-| Log Source | Security Monitoring Purpose |
-|---|---|
+| **Log Source** | **Security Monitoring Purpose** |
+| ------------------- | -------------------------------- |
 | Windows Event Logs | Authentication, account activity, and system events |
 | Sysmon | Process creation, network connections, and other endpoint activity |
 | Firewall Logs | Network connections and blocked traffic |
@@ -148,8 +172,8 @@ This project extends beyond historical breach analysis by examining the security
 
 **Lab Environment:**
 
-| Component | Configuration |
-|---|---|
+| **Component** | **Configuration** |
+| ----------------------- | ------------------------------ |
 | Host Operating System | Windows 11 |
 | Virtualization Platform | VMware Workstation |
 | Host Memory | 16 GB RAM |
@@ -179,8 +203,8 @@ Each item is assessed based on its exposure, potential security risk, and availa
 
 The home lab security architecture is evaluated using six defensive layers.
 
-| Security Layer | Example Controls |
-|---|---|
+| **Security Layer** | **Example Controls** |
+| ----------------------- | ------------------------------------------------------------------------ |
 | Perimeter | Router firewall and secure Wi-Fi configuration |
 | Network | Network segmentation, VMware Host-only networking, and firewall rules |
 | Host | Windows Defender Antivirus, host firewall, and system updates |
@@ -215,46 +239,34 @@ Through this project, I explored:
 ## Repository Structure
 
 ```text
-breach-autopsy-portfolio/
+Breach-Autopsy/
 │
-├── README.md                      # Project overview, breaches chosen, link to final PDF
+├── README.md
 │
-├── 01-research/
-│   ├── sources.md                 # Links to every report, grouped by breach
-│   ├── equifax/
-│   │   ├── notes.md               # Raw timeline and key facts
-│   │   └── report-links.md
-│   ├── target/
-│   │   ├── notes.md
-│   │   └── report-links.md
-│   └── colonial-pipeline/
-│       ├── notes.md
-│       └── report-links.md
+├── website/
+│   ├── index.html
+│   ├── styles.css
+│   └── script.js
+│
+├── .github/
+│   └── workflows/
+│       └── pages.yml
+│
+├── 01-case-studies/
+│   └── sources.md
 │
 ├── 02-analysis/
-│   ├── cia-classification.md      # C/I/A hit per breach, with the "why"
-│   ├── vulnerability-threat-risk.md   # Tables with likelihood x impact scores
-│   ├── lifecycle-mapping.md       # 8 stages + log source, per breach
-│   └── controls-classification.md # Preventive / detective / corrective tables
 │
 ├── 03-home-lab/
-│   ├── attack-surface.md          # Your 10+ items
-│   ├── evidence/                  # Screenshots, e.g. output of ss -tulnp
-│   └── defence-in-depth.md        # Short explanation of each layer
 │
 ├── 04-diagrams/
-│   ├── defence-in-depth.drawio    # Editable source file
-│   ├── defence-in-depth.png       # Exported image
-│   └── defence-in-depth.pdf
 │
-├── 05-final/
-│   ├── breach-autopsy-report.pdf  # The 4-page deliverable
-│   └── breach-autopsy-report.docx # Editable source
+├── 05-final-report/
 │
 └── .gitignore
 ```
 
-*The structure above represents the intended organization. Keep only files that are actually present in the repository.*
+*The structure above highlights the main project folders and website files. Keep only files and folders that are actually present in the repository.*
 
 ---
 
@@ -270,7 +282,7 @@ This project is based on secondary research using publicly available sources, in
 
 Incident details are documented based on available public evidence. Analytical recommendations and potential detection opportunities are distinguished from techniques confirmed in original incident reporting.
 
-Refer to [`sources.md`](01-case-studies/sources.md) for the research references.
+Refer to [`sources.md`](https://github.com/akhileshmanda21/Breach-Autopsy/blob/main/01-case-studies/sources.md) for the research references.
 
 ---
 
@@ -286,21 +298,27 @@ No unauthorized access, exploitation, or testing of third-party systems was perf
 
 ## Author
 
-**Cybersecurity Learner | Aspiring SOC Analyst | Blue Team Enthusiast**
+Akhilesh Manda
+
+GitHub: @akhileshmanda21
 
 This project is part of my ongoing journey to develop practical skills in security monitoring, threat analysis, incident investigation, vulnerability assessment, and defensive security operations.
 
 **Focus Areas:** SOC Operations | SIEM | Threat Detection | Incident Response | Blue Team Security
 
+## Project Contents
 
-## Project contents
+- [Research sources](https://github.com/akhileshmanda21/Breach-Autopsy/blob/main/01-case-studies/sources.md)
+- [Breach case studies](https://github.com/akhileshmanda21/Breach-Autopsy/tree/main/01-case-studies)
+- [Breach analysis](https://github.com/akhileshmanda21/Breach-Autopsy/tree/main/02-analysis)
+- [Home lab](https://github.com/akhileshmanda21/Breach-Autopsy/tree/main/03-home-lab)
+- [Defence-in-depth diagram](https://github.com/akhileshmanda21/Breach-Autopsy/blob/main/04-diagrams/defence-in-depth.drawio)
+- [Interactive project website](https://akhileshmanda21.github.io/Breach-Autopsy/)
 
-- [Research sources](./01-case-studies/sources.md)
-- [Breach case studies](./01-case-studies/)
-- [Breach analysis](./02-analysis/)
-- [Home lab](./03-home-lab/)
-- [Defence-in-depth diagram](./04-diagrams/defence-in-depth.drawio)
+## Final Deliverable
 
-## Final deliverable
+[Download the four-page breach autopsy report (PDF)](https://github.com/akhileshmanda21/Breach-Autopsy/blob/main/05-final-report/breach-autopsy-report.pdf)
 
-[Download the four-page breach autopsy report (PDF)](./05-final-report/breach-autopsy-report.pdf).
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
