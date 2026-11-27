@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="Breach Autopsy — real-world cyber incident investigations, attack analysis, SOC detection opportunities and defensive security lessons.">
+  <title>Breach Autopsy | Investigate. Understand. Defend.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scanline" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Breach Autopsy home">
+      <span class="brand-mark">B<span>/</span>A</span>
+      <span class="brand-name">BREACH<span>AUTOPSY</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#investigations">Investigations</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#soc">SOC Insights</a>
+      <a href="#lab">Home Lab</a>
+    </nav>
+    <a class="top-cta" href="https://github.com/akhileshmanda21/Breach-Autopsy" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> DIGITAL INCIDENT INVESTIGATION PLATFORM</div>
+        <h1>Every breach<br>leaves <span>evidence.</span></h1>
+        <p class="hero-lead">Investigate real-world cyber incidents. Understand how attackers got in. Discover what defenders can learn.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#investigations">Explore investigations <b>→</b></a>
+          <a class="button button-quiet" href="https://github.com/akhileshmanda21/Breach-Autopsy" target="_blank" rel="noreferrer"> <span class="github-mark">⌘</span> Source code</a>
+        </div>
+        <div class="hero-meta"><span>RESEARCH-DRIVEN</span><i></i><span>BLUE TEAM FOCUSED</span><i></i><span>EDUCATIONAL</span></div>
+      </div>
+      <div class="terminal-wrap reveal">
+        <div class="terminal">
+          <div class="terminal-head"><div class="window-dots"><i></i><i></i><i></i></div><span>incident-analysis / terminal</span><b>● LIVE VIEW</b></div>
+          <div class="terminal-body">
+            <p class="muted">BREACH-AUTOPSY // ANALYSIS CONSOLE</p>
+            <p><span class="prompt">analyst@autopsy:~$</span> load investigations</p>
+            <p class="success">[+] Equifax_2017 ........ loaded</p>
+            <p class="success">[+] Target_2013 ......... loaded</p>
+            <p class="success">[+] Colonial_2021 ...... loaded</p>
+            <p><span class="prompt">analyst@autopsy:~$</span> map attack_surface</p>
+            <div class="terminal-progress"><span></span></div>
+            <p class="success">[✓] Evidence mapped. Defensive insights ready.</p>
+            <p class="cursor-line"><span class="prompt">analyst@autopsy:~$</span> <span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="float-tag tag-one"><span>⌁</span> THREAT ANALYSIS</div>
+        <div class="float-tag tag-two"><span>✓</span> DEFENSIVE RESEARCH</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO INVESTIGATE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>03</strong><span>REAL-WORLD INCIDENTS</span></div>
+      <div><strong>08</strong><span>ATTACK LIFECYCLE STAGES</span></div>
+      <div><strong>CIA</strong><span>IMPACT ASSESSMENT</span></div>
+      <div><strong>SOC</strong><span>DETECTION PERSPECTIVE</span></div>
+    </section>
+
+    <section class="section investigations" id="investigations">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow">01 / CASE FILES</div><h2>Choose an <span>investigation.</span></h2></div>
+        <p>Three major incidents. Three different paths to compromise. One goal: understand the failure and strengthen the defence.</p>
+      </div>
+      <div class="filter-row reveal">
+        <span class="filter-label">FILTER CASES</span>
+        <button class="filter active" data-filter="all">All cases <b>03</b></button>
+        <button class="filter" data-filter="data">Data breach</button>
+        <button class="filter" data-filter="malware">Malware / POS</button>
+        <button class="filter" data-filter="ransomware">Ransomware</button>
+      </div>
+      <div class="case-grid">
+        <article class="case-card reveal" data-category="data">
+          <div class="case-top"><span class="case-id">CASE FILE / 001</span><span class="status">ANALYSED</span></div>
+          <div class="case-art equifax"><div class="art-grid"></div><span class="art-code">CVE-2017-5638</span><div class="art-symbol">E<span>Q</span></div></div>
+          <div class="case-content"><div class="case-type">DATA BREACH <span>•</span> 2017</div><h3>Equifax</h3><p>An unpatched Apache Struts vulnerability opened the door to the exposure of sensitive personal information.</p><div class="case-tags"><span>Vulnerability</span><span>Patch management</span><span>Data exposure</span></div><a href="#methodology" class="text-link">Explore analysis <b>→</b></a></div>
+        </article>
+        <article class="case-card reveal" data-category="malware">
+          <div class="case-top"><span class="case-id">CASE FILE / 002</span><span class="status">ANALYSED</span></div>
+          <div class="case-art target"><div class="art-grid"></div><span class="art-code">THIRD-PARTY ACCESS</span><div class="target-rings"><i></i><i></i><i></i></div></div>
+          <div class="case-content"><div class="case-type">POS MALWARE <span>•</span> 2013</div><h3>Target</h3><p>Compromised third-party vendor credentials helped attackers reach point-of-sale systems and payment data.</p><div class="case-tags"><span>Vendor access</span><span>Segmentation</span><span>POS security</span></div><a href="#methodology" class="text-link">Explore analysis <b>→</b></a></div>
+        </article>
+        <article class="case-card reveal" data-category="ransomware">
+          <div class="case-top"><span class="case-id">CASE FILE / 003</span><span class="status">ANALYSED</span></div>
+          <div class="case-art colonial"><div class="art-grid"></div><span class="art-code">VPN / MFA GAP</span><div class="pipeline"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="case-content"><div class="case-type">RANSOMWARE <span>•</span> 2021</div><h3>Colonial Pipeline</h3><p>A compromised legacy VPN account without MFA was associated with ransomware and operational disruption.</p><div class="case-tags"><span>Identity security</span><span>VPN</span><span>Ransomware</span></div><a href="#methodology" class="text-link">Explore analysis <b>→</b></a></div>
+        </article>
+      </div>
+      <p class="section-note">Case summaries are based on publicly available reporting. Analysis and detection ideas are educational interpretations, not official incident findings.</p>
+    </section>
+
+    <section class="method-section" id="methodology">
+      <div class="section section-inner">
+        <div class="section-heading reveal">
+          <div><div class="eyebrow">02 / INVESTIGATION FRAMEWORK</div><h2>Break it down.<br><span>Build better defence.</span></h2></div>
+          <p>Each case is examined through a consistent security analysis framework, from business impact to practical defensive controls.</p>
+        </div>
+        <div class="framework-grid">
+          <div class="framework-card reveal"><span class="framework-num">01</span><div class="framework-icon">◈</div><h3>CIA Triad</h3><p>Assess confidentiality, integrity and availability impact.</p><span class="mini-label">IMPACT ANALYSIS</span></div>
+          <div class="framework-card reveal"><span class="framework-num">02</span><div class="framework-icon">⌁</div><h3>Risk Assessment</h3><p>Evaluate likelihood and impact to prioritize security risks.</p><span class="mini-label">LIKELIHOOD × IMPACT</span></div>
+          <div class="framework-card reveal"><span class="framework-num">03</span><div class="framework-icon">⟶</div><h3>Attack Lifecycle</h3><p>Map attacker activity across eight investigation stages.</p><span class="mini-label">ATTACK MAPPING</span></div>
+          <div class="framework-card reveal"><span class="framework-num">04</span><div class="framework-icon">⌘</div><h3>Defence in Depth</h3><p>Identify layered controls that prevent, detect and limit impact.</p><span class="mini-label">CONTROL STRATEGY</span></div>
+        </div>
+        <div class="lifecycle reveal">
+          <div class="lifecycle-head"><div><div class="eyebrow">ATTACK LIFECYCLE</div><h3>Follow the attack path</h3></div><span>8 STAGES / SELECT A STAGE</span></div>
+          <div class="stage-track" id="stageTrack">
+            <button class="stage active" data-stage="0"><b>01</b><span>Recon</span></button>
+            <button class="stage" data-stage="1"><b>02</b><span>Initial access</span></button>
+            <button class="stage" data-stage="2"><b>03</b><span>Execution</span></button>
+            <button class="stage" data-stage="3"><b>04</b><span>Persistence</span></button>
+            <button class="stage" data-stage="4"><b>05</b><span>Privilege / creds</span></button>
+            <button class="stage" data-stage="5"><b>06</b><span>Discovery / move</span></button>
+            <button class="stage" data-stage="6"><b>07</b><span>Collection</span></button>
+            <button class="stage" data-stage="7"><b>08</b><span>Exfil / impact</span></button>
+          </div>
+          <div class="stage-detail"><span class="stage-detail-number" id="stageNumber">01</span><div><strong id="stageTitle">Reconnaissance</strong><p id="stageDescription">Understand the target environment, exposed services and publicly available information before an intrusion attempt.</p></div><span class="stage-hint">SELECT TO INVESTIGATE <b>↗</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soc-section" id="soc">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow">03 / BLUE TEAM VIEW</div><h2>Think like a <span>SOC analyst.</span></h2></div>
+        <p>Turn incident lessons into practical monitoring ideas. Explore the telemetry that can help defenders identify suspicious behaviour.</p>
+      </div>
+      <div class="soc-panel reveal">
+        <div class="soc-panel-head"><span><i class="pulse"></i> DETECTION OPPORTUNITY MAP</span><span>ILLUSTRATIVE / NOT LIVE TELEMETRY</span></div>
+        <div class="log-list">
+          <div class="log-row"><span class="log-icon">▤</span><div><b>Windows Event Logs</b><small>Authentication, account activity and system events</small></div><span class="log-use">IDENTITY</span></div>
+          <div class="log-row"><span class="log-icon">⌘</span><div><b>Sysmon / EDR</b><small>Process creation, endpoint activity and suspicious execution</small></div><span class="log-use">ENDPOINT</span></div>
+          <div class="log-row"><span class="log-icon">⇄</span><div><b>Firewall / DNS Logs</b><small>Unusual connections, blocked traffic and suspicious lookups</small></div><span class="log-use">NETWORK</span></div>
+          <div class="log-row"><span class="log-icon">▣</span><div><b>VPN / Authentication Logs</b><small>Remote access patterns, failed logins and legacy accounts</small></div><span class="log-use">ACCESS</span></div>
+          <div class="log-row"><span class="log-icon">▥</span><div><b>Web / Database Audit Logs</b><small>Suspicious requests, unusual queries and sensitive data access</small></div><span class="log-use">APPLICATION</span></div>
+        </div>
+        <div class="soc-foot"><span>DEFENDER MINDSET</span><p>Collect the right evidence. Correlate activity. Investigate before impact grows.</p></div>
+      </div>
+    </section>
+
+    <section class="lab-section" id="lab">
+      <div class="section lab-layout">
+        <div class="lab-copy reveal"><div class="eyebrow">04 / PERSONAL SECURITY ENVIRONMENT</div><h2>Learn in a lab.<br><span>Think in layers.</span></h2><p>The project also reviews a personal virtualized lab environment and its attack surface, connecting research concepts to practical defensive security.</p><a class="button button-primary" href="https://github.com/akhileshmanda21/Breach-Autopsy/tree/main/03-home-lab" target="_blank" rel="noreferrer">View home lab files <b>↗</b></a></div>
+        <div class="lab-stack reveal">
+          <div class="stack-label">DEFENCE-IN-DEPTH MODEL</div>
+          <div class="layer layer-1"><b>06</b><span>MONITORING & RESPONSE</span><small>Wazuh · Sysmon · Logs</small></div>
+          <div class="layer layer-2"><b>05</b><span>APPLICATION & DATA</span><small>Updates · Backups · Access control</small></div>
+          <div class="layer layer-3"><b>04</b><span>IDENTITY & ACCESS</span><small>MFA · Least privilege</small></div>
+          <div class="layer layer-4"><b>03</b><span>HOST SECURITY</span><small>Defender · Host firewall</small></div>
+          <div class="layer layer-5"><b>02</b><span>NETWORK SECURITY</span><small>Segmentation · Firewall rules</small></div>
+          <div class="layer layer-6"><b>01</b><span>PERIMETER</span><small>Router · Secure Wi-Fi</small></div>
+          <div class="stack-base">WINDOWS 11 HOST / VMWARE WORKSTATION</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-grid"></div>
+      <div class="eyebrow">END OF BRIEFING / BEGIN YOUR INVESTIGATION</div>
+      <h2>Understand the breach.<br><span>Strengthen the defence.</span></h2>
+      <p>Explore the research, review the analysis and follow the project as it develops.</p>
+      <a class="button button-primary" href="https://github.com/akhileshmanda21/Breach-Autopsy" target="_blank" rel="noreferrer">Explore the GitHub repository <b>↗</b></a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">B<span>/</span>A</span><span class="brand-name">BREACH<span>AUTOPSY</span></span></a><span>EDUCATIONAL CYBERSECURITY RESEARCH · BLUE TEAM FOCUS</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
